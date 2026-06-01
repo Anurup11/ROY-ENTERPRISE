@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roy Enterprise LLC | Affordable Housing in Wilmington, DE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══════════ OVERLAY ═══════════ -->
+<div class="scrim" id="scrim"></div>
+
+<!-- ═══════════ NAVBAR ═══════════ -->
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <div class="nav-inner">
+
+      <a href="#home" class="logo">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 3L3 15.5V33h11V22h8v11h11V15.5L18 3z" fill="currentColor" opacity=".9"/>
+          <path d="M18 3L3 15.5V33h11V22h8v11h11V15.5L18 3z" stroke="currentColor" stroke-width="1.2" fill="none" opacity=".3"/>
+        </svg>
+        <div class="logo-name">ROY ENTERPRISE<small>LLC · Real Estate</small></div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#properties" class="nav-cta-btn">Find a Home</a></li>
+      </ul>
+
+      <div class="ham" id="ham">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════ MOBILE DRAWER ═══════════ -->
+<div class="drawer" id="drawer">
+  <a href="#home"       class="dl">Home</a>
+  <a href="#about"      class="dl">About</a>
+  <a href="#properties" class="dl">Properties</a>
+  <a href="#services"   class="dl">Services</a>
+  <a href="#why-us"     class="dl">Why Us</a>
+  <a href="#contact"    class="dl">Contact</a>
+  <a href="#properties" class="dl d-cta">Find a Home</a>
+</div>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img
+      src="hero-bg.jpg"
+      alt="Luxury modern villa at dusk — Roy Enterprise premier housing"
+      loading="eager"
+    >
+  </div>
+  <div class="hero-ov"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-vline"></div>
+  <div class="hero-ring" style="width:560px;height:560px;"></div>
+  <div class="hero-ring" style="width:780px;height:780px;right:-290px;opacity:.6;"></div>
+
+  <div class="wrap">
+    <div class="hero-glass-card">
+      <div class="hero-content">
+
+        <h1 class="hero-title">
+          Modern Living.<br>
+          <span class="gold">Elevated Homes.</span>
+          Your Future.
+        </h1>
+
+        <div class="hero-rule"></div>
+
+        <p class="hero-sub">
+          Wilmington's trusted partner in beautiful, quality housing. We believe everyone deserves a modern, safe, and thoughtfully crafted place to call home.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#properties" class="btn btn-gold">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+            Explore Properties
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            Get In Touch
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-ind" onclick="scrollTo('stats')">
+    <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ═══════════ STATS ═══════════ -->
+<section class="stats" id="stats">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-card fu">
+        <div class="stat-num">10+</div>
+        <div class="stat-txt"><strong>Years</strong><span>In Business</span></div>
+      </div>
+      <div class="stat-card fu" style="transition-delay:.12s">
+        <div class="stat-num">500+</div>
+        <div class="stat-txt"><strong>Families</strong><span>Housed Successfully</span></div>
+      </div>
+      <div class="stat-card fu" style="transition-delay:.24s">
+        <div class="stat-num" style="font-size:clamp(1.3rem,3vw,2rem);">Wilmington</div>
+        <div class="stat-txt"><strong>Delaware</strong><span>Proudly Local</span></div>
+      </div>
+      <div class="stat-card fu" style="transition-delay:.36s">
+        <div class="stat-num" style="font-size:clamp(1.4rem,3vw,2.2rem);">HUD</div>
+        <div class="stat-txt"><strong>Certified</strong><span>Trusted &amp; Compliant</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ═══════════ ABOUT ═══════════ -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+
+      <div class="fi" style="position:relative;">
+        <div class="about-img-wrap">
+          <img
+            src="about-bg.jpg"
+            alt="Roy Enterprise premier modern residential housing"
+          >
+          <div class="about-badge">
+            <strong>10+</strong>
+            <span>Years of Excellence</span>
+          </div>
+        </div>
+        <div class="about-deco"></div>
+      </div>
+
+      <div class="fu" style="transition-delay:.15s">
+        <div class="label">Our Story</div>
+        <h2 class="sh" style="margin-bottom:22px;">Who We Are</h2>
+        <p class="about-lead">
+          Roy Enterprise LLC is a Wilmington, Delaware based real estate company with over a decade of experience in providing affordable, quality housing to working-class families. We work closely with HUD subsidiaries and local housing programs to ensure every home we offer is stable, safe, and code-compliant.
+        </p>
+        <p class="about-text">
+          Founded by Bithin Roy, our mission has always been simple — to make homeownership and quality renting accessible to everyone, regardless of income level.
+        </p>
+        <a href="#contact" class="about-link">
+          Our Story
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ═══════════ SERVICES ═══════════ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="svc-head fu">
+      <div class="label">What We Do</div>
+      <h2 class="sh lt">Full-Service Real Estate Solutions</h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card fu">
+        <div class="svc-num">01</div>
+        <h3>Buy a Home</h3>
+        <p>Looking to own your first home? We guide you through every step of the buying process, ensuring you get the best value for your investment.</p>
+      </div>
+      <div class="svc-card fu" style="transition-delay:.15s">
+        <div class="svc-num">02</div>
+        <h3>Rent a Property</h3>
+        <p>We offer a range of rental properties that are safe, affordable, and code-compliant. Section 8 / SRAP vouchers accepted.</p>
+      </div>
+      <div class="svc-card fu" style="transition-delay:.3s">
+        <div class="svc-num">03</div>
+        <h3>Sell Your Property</h3>
+        <p>Want to list your property? We handle the marketing, negotiations, and paperwork so you get the best price with zero hassle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ═══════════ PROPERTIES ═══════════ -->
+<section class="props" id="properties">
+  <div class="wrap">
+    <div class="props-head">
+      <div>
+        <div class="label fu">Listings</div>
+        <h2 class="sh fu" style="transition-delay:.1s">Available Properties</h2>
+      </div>
+      <a href="#contact" class="btn btn-outline-dark fu" style="transition-delay:.2s">Contact for Listings</a>
+    </div>
+
+    <div class="props-grid">
+
+      <!-- ACTIVE LISTING -->
+      <div class="prop-card fu">
+        <div class="prop-img">
+          <img
+            src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=680&q=80"
+            alt="Townhouse on S. Claymont Street Wilmington DE"
+          >
+          <span class="badge badge-rent">For Rent</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-type">Townhouse · Wilmington, DE</div>
+          <div class="prop-addr">400 Block S. Claymont St,<br>Wilmington, DE 19801</div>
+          <div class="prop-meta">
+            <span>🛏 2 Bed</span>
+            <span>🚿 1 Bath</span>
+            <span>🏠 Townhouse</span>
+          </div>
+          <div class="prop-price">$1,360 <span>/ month</span></div>
+          <div class="prop-tag">✅ Section 8 / SRAP Accepted</div>
+          <div class="prop-foot">
+            <a href="#contact" class="btn btn-outline-dark" style="width:100%;justify-content:center;">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMING SOON 2 -->
+      <div class="prop-card cs fu" style="transition-delay:.15s">
+        <div class="prop-img">
+          <img
+            src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=680&q=80"
+            alt="Coming soon property"
+            style="opacity:.35;"
+          >
+          <span class="badge badge-soon">Coming Soon</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-type">New Listing · Wilmington, DE</div>
+          <div class="prop-addr" style="color:#aaa;">Property Coming Soon</div>
+          <div class="prop-meta" style="color:#bbb;"><span>🛏 — Bed</span><span>🚿 — Bath</span></div>
+          <div class="prop-price" style="color:#bbb;">$— <span>/ month</span></div>
+          <div class="prop-foot" style="margin-top:32px;">
+            <div class="btn" style="width:100%;justify-content:center;background:#f0ede9;color:#bbb;cursor:default;border:none;">Coming Soon</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMING SOON 3 -->
+      <div class="prop-card cs fu" style="transition-delay:.3s">
+        <div class="prop-img">
+          <img
+            src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=680&q=80"
+            alt="Coming soon property"
+            style="opacity:.35;"
+          >
+          <span class="badge badge-soon">Coming Soon</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-type">New Listing · Wilmington, DE</div>
+          <div class="prop-addr" style="color:#aaa;">Property Coming Soon</div>
+          <div class="prop-meta" style="color:#bbb;"><span>🛏 — Bed</span><span>🚿 — Bath</span></div>
+          <div class="prop-price" style="color:#bbb;">$— <span>/ month</span></div>
+          <div class="prop-foot" style="margin-top:32px;">
+            <div class="btn" style="width:100%;justify-content:center;background:#f0ede9;color:#bbb;cursor:default;border:none;">Coming Soon</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ═══════════ WHY US ═══════════ -->
+<section class="why" id="why-us">
+  <div class="wrap">
+    <div class="why-grid">
+      <div class="fu">
+        <div class="label">Why Us</div>
+        <h2 class="why-left" style="display:contents;"></h2>
+        <div class="why-left">
+          <h2>Why Families Trust Roy Enterprise</h2>
+          <p>We don't just find homes — we build lasting relationships with families and communities across Delaware.</p>
+        </div>
+      </div>
+      <div class="why-list">
+        <div class="why-item fu"><div class="why-check">✓</div><div class="why-txt">Over 10 years of experience in Delaware real estate</div></div>
+        <div class="why-item fu" style="transition-delay:.1s"><div class="why-check">✓</div><div class="why-txt">HUD &amp; housing subsidy compliant properties</div></div>
+        <div class="why-item fu" style="transition-delay:.2s"><div class="why-check">✓</div><div class="why-txt">Section 8 / SRAP vouchers accepted</div></div>
+        <div class="why-item fu" style="transition-delay:.3s"><div class="why-check">✓</div><div class="why-txt">Transparent process with no hidden fees</div></div>
+        <div class="why-item fu" style="transition-delay:.4s"><div class="why-check">✓</div><div class="why-txt">Dedicated support from inquiry to move-in</div></div>
+        <div class="why-item fu" style="transition-delay:.5s"><div class="why-check">✓</div><div class="why-txt">Locally owned and community focused</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ═══════════ CONTACT ═══════════ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <div class="fu">
+        <div class="label">Contact Us</div>
+        <h2>Get In Touch</h2>
+        <p>Whether you're looking to rent, buy, or list a property — we're here to help. Reach out and our team will get back to you shortly.</p>
+
+        <div class="c-items">
+          <div class="c-item">
+            <div class="c-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="c-txt"><strong>Location</strong><span>Wilmington, Delaware, United States</span></div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><line x1="9" y1="22" x2="9" y2="16"/><line x1="15" y1="22" x2="15" y2="16"/><line x1="9" y1="16" x2="15" y2="16"/><path d="M8 6h2v2H8V6zm4 0h2v2h-2V6zm4 0h2v2h-2V6zM8 11h2v2H8v-2zm4 0h2v2h-2v-2zm4 0h2v2h-2v-2z"/></svg>
+            </div>
+            <div class="c-txt"><strong>Company</strong><span>Roy Enterprise LLC</span></div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="c-txt"><strong>Email</strong><span><a href="mailto:info@royrealtyenterprise.com" style="color: inherit; text-decoration: none;">info@royrealtyenterprise.com</a></span></div>
+          </div>
+        </div>
+
+        <div class="social-row">
+          <a href="https://facebook.com/cozyaffordablehouses" target="_blank" rel="noopener" class="soc-btn" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="soc-btn" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="soc-btn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener" class="soc-btn" title="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.73 16h4.27L8.27 4H4z M4 20l6.77-6.77 M20 4l-6.77 6.77"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="fu" style="transition-delay:.2s">
+        <div class="c-form">
+          <form id="cf" onsubmit="handleForm(event)">
+            <div class="form-row">
+              <div class="fg">
+                <label for="fn">Full Name</label>
+                <input type="text" id="fn" name="name" placeholder="John Smith" required>
+              </div>
+              <div class="fg">
+                <label for="em">Email Address</label>
+                <input type="email" id="em" name="email" placeholder="john@email.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="fg">
+                <label for="ph">Phone Number</label>
+                <input type="tel" id="ph" name="phone" placeholder="(302) 000-0000">
+              </div>
+              <div class="fg">
+                <label for="int">I'm Interested In</label>
+                <select id="int" name="interest" required>
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="renting">Renting</option>
+                  <option value="buying">Buying</option>
+                  <option value="selling">Selling</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="fg">
+              <label for="msg">Message</label>
+              <textarea id="msg" name="message" placeholder="Tell us what you're looking for..." required></textarea>
+            </div>
+            <button type="submit" class="form-btn" id="fsbtn">Send Message &rarr;</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+
+      <div>
+        <div class="logo" style="margin-bottom:0;">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" style="color:var(--sandstone)">
+            <path d="M18 3L3 15.5V33h11V22h8v11h11V15.5L18 3z" fill="currentColor" opacity=".9"/>
+          </svg>
+          <div class="logo-name" style="font-size:1.2rem;">ROY ENTERPRISE<small>LLC · Real Estate</small></div>
+        </div>
+        <p class="footer-tagline">Affordable Homes. Better Lives.<br><br>Wilmington's trusted name in affordable, quality housing for working families across Delaware.</p>
+        <div class="footer-socials">
+          <a href="https://facebook.com/cozyaffordablehouses" target="_blank" rel="noopener" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener" title="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.73 16h4.27L8.27 4H4z M4 20l6.77-6.77 M20 4l-6.77 6.77"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Buy a Home</a></li>
+          <li><a href="#services">Rent a Property</a></li>
+          <li><a href="#services">Sell Your Property</a></li>
+          <li><a href="#properties">Section 8 Housing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#contact">Wilmington, Delaware</a></li>
+          <li><a href="mailto:info@royrealtyenterprise.com">info@royrealtyenterprise.com</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bot">
+      <p>&copy; 2025 Roy Enterprise LLC. All Rights Reserved.</p>
+      <p>Wilmington, Delaware</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
